@@ -1,6 +1,6 @@
 # 👋 Alexander Haritonov
 
-**Algorithm & Software Engineer | Computer Vision & 3D | Evaluation & Benchmarking** 
+**Algorithm & Software Engineer | Computer Vision, 3D, Geometry | Evaluation & Benchmarking** 
 
 ---
 
