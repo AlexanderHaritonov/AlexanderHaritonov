@@ -28,9 +28,9 @@
 | Tiny contours (16–32 points) | ~1x (no regression beyond noise) |
 
    [Issue #28846](https://github.com/opencv/opencv/issues/28846)  
-   [PR #28868](https://github.com/opencv/opencv/pull/28868) (mentee's bucket sort; fixes and improvements by me)  
-   [PR #30196](https://github.com/opencv/opencv/pull/30196) (my follow-up: dispatcher, radix sort, float support)     
-   Both PRs are under review.
+   [PR #28868](https://github.com/opencv/opencv/pull/28868) Mentee's bucket sort; fixes and improvements by me.
+   [PR #30196](https://github.com/opencv/opencv/pull/30196) My follow-up: dispatcher, radix sort, float support     
+   [PR #31395](https://github.com/opencv/opencv/pull/31395) Port to Opencv 5.x - Merged
 
 ### Depth evaluation: stereo vs. mono vs. LiDAR (KITTI)
 
